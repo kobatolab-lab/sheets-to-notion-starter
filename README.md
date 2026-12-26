@@ -2,15 +2,17 @@
 
 ![Sheets to Notion Auto-Sync Demo](demo.gif)
 
-A free, lightweight **Google Apps Script** that automatically syncs rows from **Google Sheets** to a **Notion** page on a daily schedule.
+A free **Google Sheets to Notion sync** built with **Google Apps Script** — it automatically syncs rows from Google Sheets to a Notion page on a daily schedule, **without Zapier** and with zero AI cost.
 
 A simple, no-code-friendly **Zapier alternative** (and Notion automation alternative) for spreadsheet → Notion workflows — no paid automation plan and no AI credits required.
 
+If you are looking for how to **sync Google Sheets to Notion without Zapier**, this is a copy-paste **free Apps Script** starter: open Extensions → Apps Script, paste `Code.gs`, add your Notion token, and schedule it.
+
 ## What this does
 
-- Every morning, your Google Sheet rows are pushed straight to a Notion page via the Notion API.
+- Every morning, your Google Sheets rows are pushed straight to a Notion page via the Notion API.
 - Each row becomes a bulleted item, and the page title is updated with the timestamp and item count.
-- Runs entirely inside Google Apps Script, on Google's free infrastructure.
+- Runs entirely inside Google Apps Script, on Google's free infrastructure — a free Google Sheets → Notion sync with no Zapier subscription and no AI tokens.
 
 ```
 Google Sheets (columns A + B)  →  Google Apps Script (daily)  →  Notion page
@@ -18,12 +20,23 @@ Google Sheets (columns A + B)  →  Google Apps Script (daily)  →  Notion page
 
 This repository contains the **free starter version** (one feature: daily Google Sheets → Notion auto-sync). Perfect for solo founders, Notion power users, and small teams tired of copy-pasting spreadsheets into Notion.
 
+## Why use this free Google Sheets to Notion sync?
+
+| | Zapier / paid connectors | This free Apps Script starter |
+| --- | --- | --- |
+| Cost | Monthly subscription (paid plans) | **$0** |
+| AI credits | Sometimes billed per task | **None — plain Apps Script** |
+| Setup | Connect accounts, build Zaps | Paste `Code.gs`, fill 3 placeholders, add a daily trigger |
+| Where it runs | Third-party servers | Your own Google account (Google Apps Script) |
+| License | Proprietary | **MIT (free to edit and reuse)** |
+
 ## What's included
 
 | File | Description |
 | --- | --- |
 | `Code.gs` | Daily Google Sheets → Notion auto-sync script (Google Apps Script) |
 | `README.md` | This setup guide |
+| `demo.gif` | 15-second demo of the Sheets → Notion sync |
 
 ## 3-Step Setup (about 5 minutes)
 
@@ -67,6 +80,20 @@ const CONFIG = {
 - Column A = optional label, Column B = value (rows are read from row 2 downward; the header row is skipped).
 - Row with an empty Column B is skipped.
 
+## FAQ
+
+**How do I sync Google Sheets to Notion without Zapier?**
+Use this free Google Apps Script. Paste `Code.gs` into Extensions → Apps Script, add your Notion integration token and page ID, then add a daily time-driven trigger for `syncSheetToNotion`.
+
+**Is this Google Sheets to Notion sync really free?**
+Yes. The starter script is MIT-licensed and runs on Google Apps Script's free quota. There is no Zapier plan and no AI cost.
+
+**Can I sync Google Sheets to Notion automatically every day?**
+Yes — add a Day timer trigger for `syncSheetToNotion`. The page title is updated with the sync timestamp and item count.
+
+**Does this also clean up duplicate rows in Google Sheets?**
+Not in this starter. For duplicates, see the free **Google Sheets Duplicate Checker starter**: <https://github.com/kobatolab-lab/sheets-duplicate-checker-starter> — or the $5 Duplicate Checker & Auto-Archive Kit: <https://kobatolab.gumroad.com/l/sheets-duplicate-cleaner>.
+
 ## Get the free setup guide (PDF) — $0
 
 Prefer a step-by-step guide? Download the **free starter PDF + script** on Gumroad:
@@ -89,6 +116,7 @@ Includes the 10-minute setup PDF and the clean copy-paste script:
 
 - Medium: <https://medium.com/@kobatolab>
 - Gumroad store: <https://kobatolab.gumroad.com>
+- Free Google Sheets Duplicate Checker starter: <https://github.com/kobatolab-lab/sheets-duplicate-checker-starter>
 - More free & lightweight Google Apps Script kits for Notion and Google Sheets automation: <https://kobatolab.gumroad.com>
 
 ## License
