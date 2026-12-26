@@ -1,5 +1,7 @@
 # Google Sheets → Notion Auto-Sync Starter (Google Apps Script)
 
+![Sheets to Notion Auto-Sync Demo](demo.gif)
+
 A free, lightweight **Google Apps Script** that automatically syncs rows from **Google Sheets** to a **Notion** page on a daily schedule.
 
 A simple, no-code-friendly **Zapier alternative** (and Notion automation alternative) for spreadsheet → Notion workflows — no paid automation plan and no AI credits required.
