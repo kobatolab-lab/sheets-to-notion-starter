@@ -42,7 +42,7 @@ This repository contains the **free starter version** (one feature: daily Google
 
 ### Step 1 — Prepare your Notion integration and page
 
-1. Open the Notion integrations page (<https://www.notion.so/profile/integrations>) in a desktop browser and create a **New integration**.
+1. Open the [Notion integrations page](https://www.notion.so/my-integrations) in a desktop browser and create a **New integration**.
 2. Copy the **Internal Integration Secret** (`ntn_...` or `secret_...`).
 3. Open the Notion page you want to sync to, click **••• → Connections**, and add your new integration.
 4. Copy the 32-character page ID from the end of the page URL.
@@ -92,13 +92,13 @@ Yes. The starter script is MIT-licensed and runs on Google Apps Script's free qu
 Yes — add a Day timer trigger for `syncSheetToNotion`. The page title is updated with the sync timestamp and item count.
 
 **Does this also clean up duplicate rows in Google Sheets?**
-Not in this starter. For duplicates, see the free **Google Sheets Duplicate Checker starter**: <https://github.com/kobatolab-lab/sheets-duplicate-checker-starter> (free starter PDF + script on Gumroad, $0: <https://kobatolab.gumroad.com/l/sheets-duplicate-checker-free>) — or the $5 Duplicate Checker & Auto-Archive Kit: <https://kobatolab.gumroad.com/l/sheets-duplicate-cleaner>.
+Not in this starter. For duplicates, see the free **[Google Sheets Duplicate Checker starter](https://github.com/kobatolab-lab/sheets-duplicate-checker-starter)** ([free starter PDF + script on Gumroad, $0](https://kobatolab.gumroad.com/l/sheets-duplicate-checker-free)) — or the $5 [Duplicate Checker & Auto-Archive Kit](https://kobatolab.gumroad.com/l/sheets-duplicate-cleaner).
 
 ## Get the free setup guide (PDF) — $0
 
 Prefer a step-by-step guide? Download the **free starter PDF + script** on Gumroad:
 
-👉 **<https://kobatolab.gumroad.com/l/sheets-notion-free>** — $0
+👉 **[Download the free starter PDF + script on Gumroad](https://kobatolab.gumroad.com/l/sheets-notion-free)** — $0
 
 ## Want the full kit? — $5
 
@@ -110,22 +110,22 @@ The **Google Sheets × Notion Auto-Sync & Board Kit** adds two more ready-to-use
 
 Includes the 10-minute setup PDF and the clean copy-paste script:
 
-👉 **<https://kobatolab.gumroad.com/l/yxvqsz>** — $5
+👉 **[Get the full Google Sheets × Notion Auto-Sync & Board Kit on Gumroad](https://kobatolab.gumroad.com/l/yxvqsz)** — $5
 
 ## Get both kits together — $8 (Save $2)
 
 Want both the Sheets × Notion Auto-Sync & Board Kit ($5) and the Duplicate Checker & Auto-Archive Kit ($5)? Get them together in the **KobatoLab Automation Bundle: Sheets×Notion Sync + Duplicate Cleaner (2-in-1)** — $8 instead of $10 (save $2):
 
-👉 **<https://kobatolab.gumroad.com/l/kobatolab-automation-bundle>** — $8 (Save $2)
+👉 **[Get the 2-in-1 KobatoLab Automation Bundle on Gumroad](https://kobatolab.gumroad.com/l/kobatolab-automation-bundle)** — $8 (Save $2)
 
 ## More from KobatoLab
 
-- Medium: <https://medium.com/@kobatolab>
-- Gumroad store: <https://kobatolab.gumroad.com>
-- Free Google Sheets Duplicate Checker starter: <https://github.com/kobatolab-lab/sheets-duplicate-checker-starter>
-- Free Google Sheets Duplicate Checker starter PDF + script ($0 on Gumroad): <https://kobatolab.gumroad.com/l/sheets-duplicate-checker-free>
-- KobatoLab Automation Bundle — both kits in one, $8 (Save $2): <https://kobatolab.gumroad.com/l/kobatolab-automation-bundle>
-- More free & lightweight Google Apps Script kits for Notion and Google Sheets automation: <https://kobatolab.gumroad.com>
+- Medium: [KobatoLab on Medium](https://medium.com/@kobatolab)
+- Gumroad store: [KobatoLab on Gumroad](https://kobatolab.gumroad.com)
+- Free Google Sheets Duplicate Checker starter: [kobatolab-lab/sheets-duplicate-checker-starter](https://github.com/kobatolab-lab/sheets-duplicate-checker-starter)
+- Free Google Sheets Duplicate Checker starter PDF + script ($0 on Gumroad): [Download the free starter PDF + script on Gumroad](https://kobatolab.gumroad.com/l/sheets-duplicate-checker-free)
+- KobatoLab Automation Bundle — both kits in one, $8 (Save $2): [Get the 2-in-1 KobatoLab Automation Bundle on Gumroad](https://kobatolab.gumroad.com/l/kobatolab-automation-bundle)
+- More free & lightweight Google Apps Script kits for Notion and Google Sheets automation: [Browse more kits on Gumroad](https://kobatolab.gumroad.com)
 
 ## License
 
