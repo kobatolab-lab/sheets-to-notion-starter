@@ -92,7 +92,7 @@ Yes. The starter script is MIT-licensed and runs on Google Apps Script's free qu
 Yes — add a Day timer trigger for `syncSheetToNotion`. The page title is updated with the sync timestamp and item count.
 
 **Does this also clean up duplicate rows in Google Sheets?**
-Not in this starter. For duplicates, see the free **Google Sheets Duplicate Checker starter**: <https://github.com/kobatolab-lab/sheets-duplicate-checker-starter> — or the $5 Duplicate Checker & Auto-Archive Kit: <https://kobatolab.gumroad.com/l/sheets-duplicate-cleaner>.
+Not in this starter. For duplicates, see the free **Google Sheets Duplicate Checker starter**: <https://github.com/kobatolab-lab/sheets-duplicate-checker-starter> (free starter PDF + script on Gumroad, $0: <https://kobatolab.gumroad.com/l/sheets-duplicate-checker-free>) — or the $5 Duplicate Checker & Auto-Archive Kit: <https://kobatolab.gumroad.com/l/sheets-duplicate-cleaner>.
 
 ## Get the free setup guide (PDF) — $0
 
@@ -112,11 +112,19 @@ Includes the 10-minute setup PDF and the clean copy-paste script:
 
 👉 **<https://kobatolab.gumroad.com/l/yxvqsz>** — $5
 
+## Get both kits together — $8 (Save $2)
+
+Want both the Sheets × Notion Auto-Sync & Board Kit ($5) and the Duplicate Checker & Auto-Archive Kit ($5)? Get them together in the **KobatoLab Automation Bundle: Sheets×Notion Sync + Duplicate Cleaner (2-in-1)** — $8 instead of $10 (save $2):
+
+👉 **<https://kobatolab.gumroad.com/l/kobatolab-automation-bundle>** — $8 (Save $2)
+
 ## More from KobatoLab
 
 - Medium: <https://medium.com/@kobatolab>
 - Gumroad store: <https://kobatolab.gumroad.com>
 - Free Google Sheets Duplicate Checker starter: <https://github.com/kobatolab-lab/sheets-duplicate-checker-starter>
+- Free Google Sheets Duplicate Checker starter PDF + script ($0 on Gumroad): <https://kobatolab.gumroad.com/l/sheets-duplicate-checker-free>
+- KobatoLab Automation Bundle — both kits in one, $8 (Save $2): <https://kobatolab.gumroad.com/l/kobatolab-automation-bundle>
 - More free & lightweight Google Apps Script kits for Notion and Google Sheets automation: <https://kobatolab.gumroad.com>
 
 ## License
