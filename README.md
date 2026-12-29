@@ -8,6 +8,16 @@ A simple, no-code-friendly **Zapier alternative** (and Notion automation alterna
 
 If you are looking for how to **sync Google Sheets to Notion without Zapier**, this is a copy-paste **free Apps Script** starter: open Extensions → Apps Script, paste `Code.gs`, add your Notion token, and schedule it.
 
+## Free vs $5 Full Kit vs $8 2-in-1 Bundle
+
+| Option | Price | What you get | Get it |
+| --- | --- | --- | --- |
+| **Free Starter** | **$0** | Daily Google Sheets → Notion sync only | [Free Starter ($0)](https://kobatolab.gumroad.com/l/sheets-notion-free?utm_source=github&utm_medium=organic) |
+| **$5 Full Kit** — Google Sheets × Notion Auto-Sync & Auto-Archive Kit | **$5** | 2h auto-archive + smart ID numbering + 10-min PDF guide | [Get the $5 Full Kit](https://kobatolab.gumroad.com/l/yxvqsz?utm_source=github&utm_medium=organic) |
+| **$8 2-in-1 Bundle** | **$8 (Save $2)** | Both Auto-Sync & Duplicate Cleaner kits | [Get the $8 2-in-1 Bundle](https://kobatolab.gumroad.com/l/kobatolab-automation-bundle?utm_source=github&utm_medium=organic) |
+
+Free = daily sync only. $5 Full Kit adds 2h auto-archive + smart ID numbering + a 10-min PDF guide. $8 2-in-1 Bundle includes both kits and saves $2.
+
 ## What this does
 
 - Every morning, your Google Sheets rows are pushed straight to a Notion page via the Notion API.
@@ -37,6 +47,12 @@ This repository contains the **free starter version** (one feature: daily Google
 | `Code.gs` | Daily Google Sheets → Notion auto-sync script (Google Apps Script) |
 | `README.md` | This setup guide |
 | `demo.gif` | 15-second demo of the Sheets → Notion sync |
+
+## Free Gist 3 — `onEdit` → installable trigger + 30s LockService wait
+
+Need an `onEdit` script that can call external APIs such as `UrlFetchApp`? The full copy-paste version is on GitHub Gist: `handleSheetEdit`, `installEditTrigger()`, and a guard that waits up to 30 seconds with `LockService.getScriptLock().tryLock(30000)`.
+
+👉 **[Open Gist 3 — full script](https://gist.github.com/kobatolab-lab/13b0fad6a4eec7697dcfe7a4505e22d6)**
 
 ## 3-Step Setup (about 5 minutes)
 
@@ -121,6 +137,7 @@ Want both the Sheets × Notion Auto-Sync & Board Kit ($5) and the Duplicate Chec
 ## More from KobatoLab
 
 - Medium: [KobatoLab on Medium](https://medium.com/@kobatolab)
+- Free Gist 3 — `onEdit` → installable trigger + 30s LockService wait: [Open Gist 3](https://gist.github.com/kobatolab-lab/13b0fad6a4eec7697dcfe7a4505e22d6)
 - Gumroad store: [KobatoLab on Gumroad](https://kobatolab.gumroad.com?utm_source=github&utm_medium=organic)
 - Free Google Sheets Duplicate Checker starter: [kobatolab-lab/sheets-duplicate-checker-starter](https://github.com/kobatolab-lab/sheets-duplicate-checker-starter)
 - Free Google Sheets Duplicate Checker starter PDF + script ($0 on Gumroad): [Download the free starter PDF + script on Gumroad](https://kobatolab.gumroad.com/l/sheets-duplicate-checker-free?utm_source=github&utm_medium=organic)
